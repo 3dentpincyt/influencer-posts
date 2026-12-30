@@ -41,6 +41,14 @@
       "description": "Which one is waiting on you?\n\nWalt is an AI character.\n\n#slowliving #fixit #simplehabits"
     },
     {
+      "id": "jules-2027-01-08",
+      "channel": "jules",
+      "when": "2027-01-08T08:00:00-06:00",
+      "video": "https://raw.githubusercontent.com/3dentpincyt/influencer-posts/main/v/jules/jules-talk-3.mp4",
+      "title": "One honest question.",
+      "description": "One honest question. If it scares them off, it did its job. Would you send it?\n\nJules is an AI character.\n\n#datingtips #situationship #moderndating"
+    },
+    {
       "id": "walt-2027-01-12",
       "channel": "walt",
       "when": "2027-01-12T08:00:00-06:00",
@@ -49,12 +57,28 @@
       "description": "When did you last walk without anything in your ears?\n\nWalt is an AI character.\n\n#slowliving #walking #unplug"
     },
     {
+      "id": "jules-2027-01-12",
+      "channel": "jules",
+      "when": "2027-01-12T08:00:00-06:00",
+      "video": "https://raw.githubusercontent.com/3dentpincyt/influencer-posts/main/v/jules/jules-talk-4.mp4",
+      "title": "You don't miss them.",
+      "description": "You don't miss them. You miss having someone to tell. Who gets your good news now?\n\nJules is an AI character.\n\n#breakup #movingon #friendship"
+    },
+    {
       "id": "walt-2027-01-15",
       "channel": "walt",
       "when": "2027-01-15T08:00:00-06:00",
       "video": "https://raw.githubusercontent.com/3dentpincyt/influencer-posts/main/v/walt/walt-talk-5.mp4",
       "title": "Write down one thing you finished today",
       "description": "Not ten things you didn't. What's yours?\n\nWalt is an AI character. His workbook, 30 Slow Mornings: thirtysmalldays.gumroad.com/l/slow-mornings\n\n#slowliving #simplehabits #onethingatatime"
+    },
+    {
+      "id": "jules-2027-01-15",
+      "channel": "jules",
+      "when": "2027-01-15T08:00:00-06:00",
+      "video": "https://raw.githubusercontent.com/3dentpincyt/influencer-posts/main/v/jules/jules-talk-5.mp4",
+      "title": "Potential is not a personality trait.",
+      "description": "Potential is not a personality trait. So, do you like Tuesday?\n\nJules is an AI character. Her situationship exit workbook is linked on her channel.\n\n#situationship #datingadvice #dating"
     },
     {
       "id": "walt-2027-01-19",
