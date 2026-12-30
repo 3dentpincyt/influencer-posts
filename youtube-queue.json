@@ -1,1 +1,12 @@
-{ "posts": [] }
+{
+  "posts": [
+    {
+      "id": "jules-2027-01-05",
+      "channel": "jules",
+      "when": "2027-01-05T08:00:00-06:00",
+      "video": "https://raw.githubusercontent.com/3dentpincyt/influencer-posts/main/v/jules/jules-talk-1.mp4",
+      "title": "He's not bad at texting.",
+      "description": "He's not bad at texting. He's good at choosing. Who needs to hear this?\n\nJules is an AI character. Her situationship exit workbook is linked on her channel.\n\n#situationship #datingadvice #texting"
+    }
+  ]
+}
